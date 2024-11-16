@@ -1,0 +1,3 @@
+blah blah blah it uses a cool service named "VirtualInputManager", and for it to work it _"simulates"_ a mouse cursor to click on the button, but it also bugs out when other things are open, that do not support it properly, like Rayfield (because Rayfield is very advanced), so to prevent messing up both Rayfield and all of your glorified options, we automatically enable it.
+
+that's why we recommend using a keybind to enable/disable (toggle) it.
